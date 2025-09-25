@@ -1,0 +1,100 @@
+<html>
+    <head>
+        <title>Josh Dashboard</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <div class="date-time">
+                        <h2 id="time" class="time"></h2>
+                        <h2 id="date" class="date"></h2>
+                    </div>
+                    <a href="https://standpoint.atlassian.net/jira/servicedesk/projects/FSHD/queues/custom/18">
+                        <li>Jira - Active</li>
+                    </a>
+                    <a href="https://mail.google.com/mail/u/0/#inbox">
+                        <li>Gmail</li>
+                    </a>
+                    <a href="https://drive.google.com/drive/home">
+                        <li>Google Drive</li>
+                    </a>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <section id="info" class="info">
+                <div class="top">
+                    <div id="weather" class="weather">
+                        <div class="weather-icon-temp">
+                            <img id="weather-icon" class="weather-icon" />
+                            <p id="weather-temp" class="weather-temp"></p>
+                        </div>
+                        <p id="weather-desc" class="weather-desc"></p>
+                        <p id="weather-location" class="weather-location"></p>
+                    </div>
+
+                    <div id="quote" class="quote">
+                        <p id="quote-text"></p>
+                        <p id="quote-author"></p>
+                    </div>
+                </div>
+
+                <div id="news" class="news">
+                    <div id="news-1" class="news-div">
+                        <a id="news-1-link">
+                            <img id="news-1-img" />
+                            <p id="news-1-title" class="news-title"></p>
+                            <hr>
+                            <p id="news-1-description" class="news-description"></p>
+                        </a>
+                    </div>
+                    <div id="news-2" class="news-div">
+                        <a id="news-2-link">
+                            <img id="news-2-img" />
+                            <p id="news-2-title" class="news-title"></p>
+                            <hr>
+                            <p id="news-2-description" class="news-description"></p>
+                        </a>
+                    </div>
+                    <div id="news-3" class="news-div">
+                        <a id="news-3-link">
+                            <img id="news-3-img" />
+                            <p id="news-3-title" class="news-title"></p>
+                            <hr>
+                            <p id="news-3-description" class="news-description"></p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bottom">
+                    <div id="facts" class="facts">
+                        <h4 class="bottom-title">Random Fact</h4>
+                        <p id="facts-text"></p>
+                    </div>
+                    <div id="stocks" class="stocks">
+                        <h4 class="bottom-title">Stock Info (Last Price)</h4>
+                        <p id="stock-1"></p>
+                        <p id="stock-2"></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="football-rankings">
+                <div id="football" class="football">
+                    <p id="football-title">AP Poll</p>
+                    <div id="football-ranks"></div>
+                </div>
+            </section>
+        </main>
+    
+        <script type="module" src="index.js"></script>
+    </body>
+</html>

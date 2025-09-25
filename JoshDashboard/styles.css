@@ -1,0 +1,267 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito Sans", sans-serif;
+    height: 100%;
+    color: whitesmoke;
+    overflow: hidden;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  height: 75px;
+}
+
+nav {
+    background-color: #1b66a3;
+    display: block;
+    border-bottom: 2px solid #1f1f1f;
+}
+
+nav > ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.date-time {
+    display: flex;
+    align-self: left;
+    margin-right: auto;
+    text-shadow: 2px 2px #333333;
+}
+
+.time {
+    margin-left: 1em;
+}
+
+.date {
+    margin-left: 2em;
+}
+
+nav > ul > a {
+    text-decoration: none;
+}
+
+nav > ul > a > li {
+    list-style: none;
+    margin-right: 60px;
+    color: whitesmoke;
+    font-size: 1.15rem;
+    border: 2px solid #1f1f1f;
+    padding: 0.1em 1em;
+    border-radius: 15px;
+    background-color: whitesmoke;
+    color: #1b66a3;
+    font-weight: 700;
+}
+
+nav > ul > a > li:hover,
+nav > ul > a > li:focus {
+    background-color: #1b66a3;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    padding-top: 6em;
+    min-height: 100vh;
+    height: 100%;
+}
+
+.info {
+    width: 90%;
+    background-image: url("./background-images/barack-obama.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100%;
+    padding-top: 1em;
+    
+}
+
+.top {
+    display: flex;
+    justify-content: space-around;
+    margin-right: 1em;
+}
+
+.weather {
+    width: 15%;
+    height: 25%;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 1px 1px #333333;
+}
+
+.weather-icon-temp {
+    display: flex;
+}
+
+.weather-icon {
+    width: 100px;
+    height: 100px;
+}
+
+.weather-temp {
+    font-size: 2rem;
+}
+
+.weather-desc,
+.weather-location {
+    font-size: 1rem;
+    margin: 0 0 0.3em 0;
+}
+
+.quote {
+    width: 35%;
+    text-align: center;
+    color: whitesmoke;
+    text-shadow: 2px 2px #333333;
+    font-size: 1.25rem;
+    padding: 0;
+    font-weight: 700;
+}
+
+.news {
+    display: flex;
+    justify-content: center;
+    margin: 8em 0 3em 0;
+    text-shadow: 1px 1px #333333;
+}
+
+.news-div {
+    width: 350px;
+    text-align: center;
+    border: 5px solid black;
+    margin: 0 10em;
+    padding-top: 1em;
+    background-color: #1b66a3;
+}
+
+.news-div > a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: 600;
+}
+
+.news-div > a > img {
+    width: 250px;
+    height: 150px;
+    border-radius: 5%;
+}
+
+.news-title {
+    font-size: 1.2rem;
+    font-weight: 900;
+    padding: 0.5em 1em 0 1em;
+}
+
+.news-description {
+    font-size: 0.8rem;
+    /* text-align: left; */
+    padding: 1em;
+}
+
+hr {
+    width: 80%;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.2rem;
+    text-shadow: 2px 2px #333333;
+}
+
+.bottom-title {
+    text-decoration: underline;
+    text-align: center;
+    font-weight: 700;
+}
+
+.facts {
+    width: 50%;
+    text-align: center;
+    color: whitesmoke;
+    padding: 0 1em 0 1em;
+}
+
+.stocks {
+    color: whitesmoke;
+    padding: 0 1em 0 1em;
+    text-align: center;
+}
+
+.football-rankings {
+    width: 80%;
+    flex: 1; 
+    height: auto; 
+    min-height: 100%; 
+}
+
+.football {
+    border: 2px solid black;
+    width: 100%;
+    font-size: 0.97rem;
+    color: whitesmoke;
+    background-color: #1b66a3;
+    padding: 0;
+    text-shadow: 2px 2px #383838;
+    padding-left: 1em;
+    height: 100%;
+    font-weight: 700;
+}
+
+#football-title {
+    text-decoration: underline;
+    font-weight: 900;
+    text-align: center;
+}
+
+
+@media screen and (max-height: 700px) {
+
+    .quote {
+        font-size: 1rem;
+    }
+
+    .news {
+        margin: 1em 0 1em 0;
+    }
+
+    .news-div {
+        width: 600px;
+        height: auto;
+        text-align: center;
+        border: 5px solid black;
+        margin: 0 10em;
+        padding-top: 1em;
+        background-color: #1b66a3;
+    }
+
+    .news-title {
+        font-size: 0.8rem;
+    }
+
+    .news-div > a > hr {
+        display: none;
+    }
+
+    .news-description {
+        display: none;
+    }
+
+    .football {
+        font-size: 0.62rem;
+    }
+}

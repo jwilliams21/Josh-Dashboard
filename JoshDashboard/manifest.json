@@ -1,0 +1,18 @@
+{
+    "manifest_version": 3,
+    "name": "Josh Dashboard",
+    "version": "1.0.0",
+    "description": "All Josh All The Time",
+    "icons": {
+        "16": "./background-images/app-icon.jpg",
+        "32": "./background-images/app-icon.jpg",
+        "48": "./background-images/app-icon.jpg",
+        "128": "./background-images/app-icon.jpg"
+    },
+    "action": {
+        "default_icon": "./weather-images/sunny.png"
+    },
+    "chrome_url_overrides": {
+        "newtab": "index.html"
+    }
+}
